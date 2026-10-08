@@ -1,0 +1,164 @@
+{
+  "lookback_hours": 36,
+  "per_source": 2,
+  "per_category": 5,
+  "summary_chars": 140,
+  "sources": [
+    {
+      "id": "fed-press",
+      "name": "美联储",
+      "category": "宏观",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    },
+    {
+      "id": "fed-speeches",
+      "name": "美联储讲话",
+      "category": "宏观",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://www.federalreserve.gov/feeds/speeches.xml"
+    },
+    {
+      "id": "bea",
+      "name": "美国经济分析局",
+      "category": "宏观",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://www.bea.gov/rss/rss.xml"
+    },
+    {
+      "id": "bis-press",
+      "name": "国际清算银行",
+      "category": "宏观",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://www.bis.org/doclist/all_pressrels.rss"
+    },
+    {
+      "id": "sec-watchlist",
+      "name": "SEC 披露",
+      "category": "微观",
+      "kind": "sec",
+      "share": "public",
+      "forms": ["8-K", "10-K", "10-Q", "6-K", "20-F"],
+      "companies": [
+        {"name": "NVIDIA", "cik": "0001045810"},
+        {"name": "TSMC", "cik": "0001046179"},
+        {"name": "ASML", "cik": "0000937966"},
+        {"name": "Broadcom", "cik": "0001730168"},
+        {"name": "AMD", "cik": "0000002488"},
+        {"name": "Microsoft", "cik": "0000789019"},
+        {"name": "Apple", "cik": "0000320193"},
+        {"name": "Alphabet", "cik": "0001652044"},
+        {"name": "Amazon", "cik": "0001018724"},
+        {"name": "Meta", "cik": "0001326801"}
+      ]
+    },
+    {
+      "id": "cftc",
+      "name": "美国商品期货交易委员会",
+      "category": "微观",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://www.cftc.gov/rss.xml"
+    },
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face 每日论文",
+      "category": "前沿科技",
+      "kind": "hf-papers",
+      "share": "paper",
+      "url": "https://huggingface.co/api/daily_papers"
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face 博客",
+      "category": "前沿科技",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "前沿科技",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI",
+      "category": "前沿科技",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://importai.substack.com/feed"
+    },
+    {
+      "id": "epoch",
+      "name": "Epoch AI",
+      "category": "前沿科技",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://epoch.ai/atom.xml"
+    },
+    {
+      "id": "ieee",
+      "name": "IEEE Spectrum",
+      "category": "前沿科技",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://spectrum.ieee.org/feeds/feed.rss"
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "category": "前沿科技",
+      "kind": "feed",
+      "share": "public",
+      "url": "https://www.nature.com/nature.rss"
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "category": "研报",
+      "kind": "feed",
+      "share": "private",
+      "url": "https://semianalysis.com/feed"
+    },
+    {
+      "id": "nber",
+      "name": "NBER",
+      "category": "研报",
+      "kind": "feed",
+      "share": "paper",
+      "url": "https://www.nber.org/rss/new.xml"
+    },
+    {
+      "id": "feds",
+      "name": "美联储 FEDS",
+      "category": "研报",
+      "kind": "feed",
+      "share": "paper",
+      "url": "https://www.federalreserve.gov/feeds/feds.xml"
+    },
+    {
+      "id": "arxiv-cs",
+      "name": "arXiv 计算机",
+      "category": "论文",
+      "kind": "feed",
+      "share": "paper",
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL+OR+cat:cs.RO&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending"
+    },
+    {
+      "id": "arxiv-econ",
+      "name": "arXiv 经济与金融",
+      "category": "论文",
+      "kind": "feed",
+      "share": "paper",
+      "url": "https://export.arxiv.org/api/query?search_query=cat:econ.GN+OR+cat:q-fin.GN+OR+cat:q-fin.PM&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending"
+    }
+  ]
+}
